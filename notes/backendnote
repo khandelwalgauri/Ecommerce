@@ -1,0 +1,36 @@
+//  npm i
+// cors-allow frontend id to access the backend from different origin
+//  dotenv-envolvement variables in our project
+//  express-server framework for nodejs,creating api's and handling requests and responses
+//  jsonwebtoken-jwt token for authentication,enable the user to login and access protected routes
+//  mongoose-mongodb object modeling tool,manage our database connection and define schemas and models
+//  nodemon-utility that automatically restarts the server when file changes are detected,improves development workflow
+// multer -will help us to handle file uploads in our backend and to store images
+// stripe,razorpay-to set up payment processing platform,integrate payment functionality into our application
+// cloudinary-cloud-based image and video management service,store and deliver media assets efficiently
+// bcrypt-this is a package which can encrypt the user password store in our database,hashing library for securely storing passwords,protect user credentials by hashing them before saving to the database
+// validator-check the data coming from user is valid or not
+
+// To install all the packages at once use the command
+// npm install cors dotenv express jsonwebtoken mongoose nodemon multer stripe cloudinary bcrypt validator
+// To run the server use the command
+// nodemon index.js
+
+// Backend notes
+// 1. Set up the server
+// 2. Connect to the database
+// 3. Define data models
+// 4. Implement authentication
+// 5. Create API endpoints
+// 6. Handle file uploads
+// 7. Integrate payment processing
+// 8. Test the API
+// 9. Deploy the server
+// 10. Monitor and maintain the server
+
+// models- help to define the structure and schema of the data we will be storing in our database
+// controllers- contain the logic for handling requests and responses for different API endpoints
+// routes- define the API endpoints and map them to the corresponding controller functions
+// middleware- functions that can be used to process requests and responses,perform tasks such as authentication,logging,and error handling
+// utils- utility functions that can be used throughout the backend codebase,helper functions for tasks such as data validation,formatting,and encryption
+// config- configuration files that contain settings and parameters for the backend server,database connection details,API keys,and other environment-specific settings
